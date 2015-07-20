@@ -1,1 +1,1 @@
-Welcome to the Zetta-Industries wiki!
+Zetta-Industries wiki: http://starchasers.pl/zetta-industries/
