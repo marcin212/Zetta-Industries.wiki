@@ -1,3 +1,3 @@
-Zetta-Industries wiki: http://starchasers.pl/zetta-industries/
+Zetta-Industries wiki: http://zi.bymarcin.com
 
 Builds at: http://ci.bymarcin.com/job/Zetta-Industries/
